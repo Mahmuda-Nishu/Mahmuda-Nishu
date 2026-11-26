@@ -18,7 +18,7 @@ and Power BI/Tableau dashboards for government and nonprofit partners.
 | [U.S. Labor Statistics Dashboard](https://github.com/Mahmuda-Nishu/nishu-streamlit-app-econ-project) | Live dashboard built on the BLS API | Python, Streamlit |
 | [Fashion-MNIST Classifier](https://github.com/Mahmuda-Nishu/fashion-mnist-pytorch) | Neural network with 90.5% test accuracy | Python, PyTorch |
 | [NYC Taxi Demand Forecasting](https://github.com/Mahmuda-Nishu/nyc-taxi-demand-forecasting) | Hourly time-series forecast for a full month | Python, statsmodels |
-| [Café Purchase Prediction](https://github.com/Mahmuda-Nishu/cafe-purchase-prediction) | Predicts meal purchases with tree-based models | Python, XGBoost |
+| [Café Purchase Prediction](https://github.com/Mahmuda-Nishu/cafe-purchase-prediction) | Compares tree models to find meal purchases (Random Forest, F1 0.67) | Python, scikit-learn |
 
 ### 📄 Research
 - *Interpretable Dual-Stream Learning for Local Wind Hazard Prediction*, IEEE GHTC 2025 — [paper](https://ieeexplore.ieee.org/document/11266183)
