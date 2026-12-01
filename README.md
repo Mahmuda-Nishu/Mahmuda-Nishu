@@ -14,7 +14,7 @@ and Power BI/Tableau dashboards for government and nonprofit partners.
 | Project | What it does | Tools |
 |---|---|---|
 | [A/B Test: Game Retention](https://github.com/Mahmuda-Nishu/ab-test-game-retention) | Bayesian A/B test on 90K players; recommended keeping the original design | Python, PyMC |
-| [Hotel Booking Dashboard](https://github.com/Mahmuda-Nishu/hotel-booking-dashboard) | Live 6-page interactive dashboard of 87K+ hotel bookings | R, Shiny, Plotly |
+| [Hotel Booking Dashboard](https://github.com/Mahmuda-Nishu/hotel-booking-dashboard) | Live 7-page interactive dashboard of 87K+ hotel bookings | R, Shiny, Plotly |
 | [U.S. Labor Statistics Dashboard](https://github.com/Mahmuda-Nishu/nishu-streamlit-app-econ-project) | Live dashboard built on the BLS API | Python, Streamlit |
 | [Fashion-MNIST Classifier](https://github.com/Mahmuda-Nishu/fashion-mnist-pytorch) | Neural network with 90.5% test accuracy | Python, PyTorch |
 | [NYC Taxi Demand Forecasting](https://github.com/Mahmuda-Nishu/nyc-taxi-demand-forecasting) | Hourly time-series forecast for a full month | Python, statsmodels |
