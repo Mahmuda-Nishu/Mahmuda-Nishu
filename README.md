@@ -20,6 +20,7 @@ and Power BI/Tableau dashboards for government and nonprofit partners.
 | [NYC Taxi Demand Forecasting](https://github.com/Mahmuda-Nishu/nyc-taxi-demand-forecasting) | Hourly time-series forecast for a full month | Python, statsmodels |
 | [Café Purchase Prediction](https://github.com/Mahmuda-Nishu/cafe-purchase-prediction) | Compares tree models to find meal purchases (Random Forest, F1 0.67) | Python, scikit-learn |
 | [Restaurant Queue Simulation](https://github.com/Mahmuda-Nishu/restaurant-queue-simulation) | Collected real data on 100 customers; AnyLogic simulation showed faster service cuts waits 78% | Python, SciPy, AnyLogic |
+| [E-commerce SQL Analysis](https://github.com/Mahmuda-Nishu/ecommerce-sql-analysis) | Star schema + 12 business questions on 100K orders (CTEs, window functions) | SQL, DuckDB |
 ### 📄 Research
 - *Interpretable Dual-Stream Learning for Local Wind Hazard Prediction*, IEEE GHTC 2025 — [paper](https://ieeexplore.ieee.org/document/11266183)
 
